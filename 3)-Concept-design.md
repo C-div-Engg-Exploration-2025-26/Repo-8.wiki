@@ -117,3 +117,10 @@ flowchart TD
     E2 --> E3[Control Motor Speed]
     E3 --> E4[Adjust Direction]
 ```
+# Step Climbing Robot
+
+## Morphological Chart
+
+![Morphological Chart](morphological-chart.png)
+
+This chart shows different mechanisms and components used for the robot design.
