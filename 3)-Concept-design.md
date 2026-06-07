@@ -127,4 +127,13 @@ flowchart TD
 | 4 | Control System | ![](images/esp32.png)<br>ESP32 Microcontroller | ![](images/raspberrypi.png)<br>Raspberry Pi | ![](images/plc.png)<br>PLC (Programmable Logic Controller) | ![](images/stm32.png)<br>STM32 Microcontroller |
 | 5 | Power Management | ![](images/lithiumion.png)<br>Lithium-ion Battery | ![](images/lipolymer.png)<br>Lithium Polymer Battery | ![](images/leadacid.png)<br>Lead Acid Battery | ![](images/solar.png)<br>Solar assisted charging system |
 | 6 | Safety and Reliability | ![](images/emergency.png)<br>Emergency Stop Switch | ![](images/overcurrent.png)<br>Overcurrent Protection Circuit | ![](images/temperature.png)<br>Temperature Sensor for Motor Protection | ![](images/shock.png)<br>Shock absorbers/suspension system |
+# CONCEPT DESIGN
 
+| Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
+|------------|--------------|------------|------------|------------|------------|
+| 1 | Detect Steps | Ultrasonic Sensor | Ultrasonic Sensor | Ultrasonic sensor | LiDAR Sensor |
+| 2 | Move and Climb | Legged Mechanism | Tri-Star Wheel Mechanism | linkage mechanism | Tracked Mechanism |
+| 3 | Maintain Stability | Wide Base Chassis | Gyroscope Sensor | six wheels | Accelerometer |
+| 4 | Control System | PLC | ESP32 Microcontroller | transistor | Raspberry Pi |
+| 5 | Power Management | Lead acid Battery | Lithium-Polymer Battery | battery monitoring | Lithium Polymer Battery |
+| 6 | Safety and Reliability | Temperature Sensor | Suspension System | chassis frame | Overcurrent protection circuit |
