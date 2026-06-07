@@ -27,4 +27,11 @@ Assembly
 <img width="617" height="500" alt="image" src="https://github.com/user-attachments/assets/f7507d28-ddc0-4376-a1b0-7fcc91f5da43" />
 <img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/5db18083-6bcb-485b-ad93-ab784eee8e70" />
 
+## Flow chart
+
+
+
+## circuit diagram
+
+<img width="1173" height="407" alt="image" src="https://github.com/user-attachments/assets/78bb7243-f693-41f0-bbe5-c87022fe793e" />
 
