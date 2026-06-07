@@ -1,4 +1,4 @@
-# Sprint 1
+![alt](url)# Sprint 1
 
 ## Prototype Chassis Design
 
@@ -15,4 +15,4 @@ The image below shows the initial prototype chassis developed during **Sprint 1*
 - Prepared the platform for electronics integration.
 - Verified space allocation for future components.
 
-**Status:** 
+**Status:** ✅ Completed
