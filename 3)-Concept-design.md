@@ -117,10 +117,67 @@ flowchart TD
     E2 --> E3[Control Motor Speed]
     E3 --> E4[Adjust Direction]
 ```
-# Step Climbing Robot
+<h2 align="center">Activity - 3 : Morphological Chart</h2>
 
-## Morphological Chart
+<table border="1" cellspacing="0" cellpadding="10" width="100%">
+    
+    <tr bgcolor="#d8d0e8">
+        <th>Serial No.</th>
+        <th>Subfunctions</th>
+        <th>Means 1</th>
+        <th>Means 2</th>
+        <th>Means 3</th>
+        <th>Means 4</th>
+    </tr>
 
-![Morphological Chart](morphological-chart.png)
+    <tr align="center">
+        <td>1</td>
+        <td>Detect Steps</td>
 
-This chart shows different mechanisms and components used for the robot design.
+        <td>
+            <img src="images/infrared.png" width="120"><br>
+            Infrared Sensor
+        </td>
+
+        <td>
+            <img src="images/lidar.png" width="120"><br>
+            LiDAR Sensor
+        </td>
+
+        <td>
+            <img src="images/ultrasonic.png" width="120"><br>
+            Ultrasonic Sensor
+        </td>
+
+        <td>
+            <img src="images/camera.png" width="120"><br>
+            Camera with Image Processing
+        </td>
+    </tr>
+
+    <tr align="center">
+        <td>2</td>
+        <td>Move and Climb</td>
+
+        <td>
+            <img src="images/wheel.png" width="120"><br>
+            Wheeled Mechanism
+        </td>
+
+        <td>
+            <img src="images/tracked.png" width="120"><br>
+            Tracked Mechanism
+        </td>
+
+        <td>
+            <img src="images/linkage.png" width="120"><br>
+            Linkage Mechanism
+        </td>
+
+        <td>
+            <img src="images/tristar.png" width="120"><br>
+            Tri-Star Wheel Mechanism
+        </td>
+    </tr>
+
+</table>
