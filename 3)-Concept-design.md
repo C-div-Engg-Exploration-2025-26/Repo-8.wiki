@@ -89,7 +89,8 @@
     </tr>
 </table>
 
-##Activity 2 - Function Tree
+
+## Activity 2 - Function Tree
 
 ```mermaid
 flowchart TD
