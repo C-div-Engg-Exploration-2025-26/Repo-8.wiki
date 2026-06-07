@@ -13,6 +13,4 @@ Sprint 3
 
 <img width="1179" height="652" alt="WhatsApp Image 2026-06-07 at 9 41 14 PM" src="https://github.com/user-attachments/assets/bc303b80-72a5-4bad-93d4-e797427d0f47" />
 <img width="960" height="1280" alt="WhatsApp Image 2026-06-07 at 9 40 35 PM" src="https://github.com/user-attachments/assets/da8f11b5-b457-4cdd-82e0-ee8fdb9ae94f" />
-<img width="960" height="1280" alt="WhatsApp Image 2026-06-07 at 9 40 35 PM" src="https://github.com/user-attachments/assets/79b5203d-6f21-4bc0-a9d9-458a1fddacc1" />
-
 
