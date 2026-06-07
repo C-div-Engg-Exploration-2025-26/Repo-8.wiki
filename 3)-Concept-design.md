@@ -1,6 +1,6 @@
 <table border="1" cellspacing="0" cellpadding="5">
     <tr>
-        <th colspan="3">Activity 1</th>
+        <th colspan="3"> Activity 1 </th>
     </tr>
     <tr>
         <th>TEAM5</th>
