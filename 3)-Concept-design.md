@@ -88,5 +88,32 @@
         <td>Modify the design based on test results</td>
     </tr>
 </table>
-<h2>Activity 2 - Function Tree</h2>
-<img src="images/function-tree.png" alt="Step Climbing Bot Function Tree" width="1000">
+## Activity 2 - Function Tree
+
+```mermaid
+flowchart TD
+    A[Step Climbing Bot]
+
+    A --> B[Detect Steps]
+    A --> C[Power Management]
+    A --> D[Maintain Stability]
+    A --> E[Control System]
+
+    B --> B1[Detect Step Height]
+    B1 --> B2[Sense Obstacles]
+    B2 --> B3[Respond to Surface Changes]
+
+    C --> C1[Supply Battery Power]
+    C1 --> C2[Regulate Voltage]
+    C2 --> C3[Minimize Power Consumption]
+
+    D --> D1[Balance Centre of Gravity]
+    D1 --> D2[Distribute Weight Evenly]
+    D2 --> D3[Reduce Vibration]
+    D3 --> D4[Support Multi-Wheel Contact]
+
+    E --> E1[Receive User Commands]
+    E1 --> E2[Process Signals Using Microcontroller]
+    E2 --> E3[Control Motor Speed]
+    E3 --> E4[Adjust Direction]
+```
