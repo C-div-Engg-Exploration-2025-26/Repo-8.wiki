@@ -88,6 +88,7 @@
         <td>Modify the design based on test results</td>
     </tr>
 </table>
+
 ## Activity 2 - Function Tree
 
 ```mermaid
@@ -127,6 +128,7 @@ flowchart TD
 | 4 | Control System | ![](images/esp32.png)<br>ESP32 Microcontroller | ![](images/raspberrypi.png)<br>Raspberry Pi | ![](images/plc.png)<br>PLC (Programmable Logic Controller) | ![](images/stm32.png)<br>STM32 Microcontroller |
 | 5 | Power Management | ![](images/lithiumion.png)<br>Lithium-ion Battery | ![](images/lipolymer.png)<br>Lithium Polymer Battery | ![](images/leadacid.png)<br>Lead Acid Battery | ![](images/solar.png)<br>Solar assisted charging system |
 | 6 | Safety and Reliability | ![](images/emergency.png)<br>Emergency Stop Switch | ![](images/overcurrent.png)<br>Overcurrent Protection Circuit | ![](images/temperature.png)<br>Temperature Sensor for Motor Protection | ![](images/shock.png)<br>Shock absorbers/suspension system |
+
 # CONCEPT DESIGN
 
 | Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
