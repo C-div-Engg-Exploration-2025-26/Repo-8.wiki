@@ -88,3 +88,5 @@
         <td>Modify the design based on test results</td>
     </tr>
 </table>
+<h2>Activity 2 - Function Tree</h2>
+<img src="images/function-tree.png" alt="Step Climbing Bot Function Tree" width="1000">
