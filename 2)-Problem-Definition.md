@@ -1,12 +1,7 @@
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
 Problem Definition
---
+
 Design a automatic device that should  be aesthetically pleasing, affordable, portable, compact, and lightweight. The design aims to move smoothly in both forward and backward directions, and provide precise control over motor speed and direction.
-
-
-
 
 The constraints specify that the total cost must not exceed Rs.3000, the bot should have six wheels for stability, and its dimensions should be approximately 13 cm in length, 5 cm in width, and 8 cm in height.
 
@@ -19,6 +14,3 @@ Design a automatic device that should  be aesthetically pleasing, affordable, po
 
 
 
-<!--EndFragment-->
-</body>
-</html>
