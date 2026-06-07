@@ -117,67 +117,189 @@ flowchart TD
     E2 --> E3[Control Motor Speed]
     E3 --> E4[Adjust Direction]
 ```
-<h2 align="center">Activity - 3 : Morphological Chart</h2>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Morphological Chart</title>
 
-<table border="1" cellspacing="0" cellpadding="10" width="100%">
-    
-    <tr bgcolor="#d8d0e8">
-        <th>Serial No.</th>
-        <th>Subfunctions</th>
-        <th>Means 1</th>
-        <th>Means 2</th>
-        <th>Means 3</th>
-        <th>Means 4</th>
-    </tr>
+<style>
 
-    <tr align="center">
-        <td>1</td>
-        <td>Detect Steps</td>
+body{
+    font-family: Arial, sans-serif;
+    background-color:#d8c8da;
+    margin:0;
+    padding:0;
+}
 
-        <td>
-            <img src="images/infrared.png" width="120"><br>
-            Infrared Sensor
-        </td>
+h1{
+    background:#343267;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin:0;
+}
 
-        <td>
-            <img src="images/lidar.png" width="120"><br>
-            LiDAR Sensor
-        </td>
+table{
+    width:100%;
+    border-collapse:collapse;
+}
 
-        <td>
-            <img src="images/ultrasonic.png" width="120"><br>
-            Ultrasonic Sensor
-        </td>
+th{
+    background:#c7c5df;
+    color:#2a2448;
+    padding:18px;
+    font-size:28px;
+    border:2px solid #b1abc9;
+}
 
-        <td>
-            <img src="images/camera.png" width="120"><br>
-            Camera with Image Processing
-        </td>
-    </tr>
+td{
+    border:2px solid #b1abc9;
+    text-align:center;
+    padding:20px;
+    background:#dbc8d8;
+    font-size:24px;
+    color:#34284f;
+}
 
-    <tr align="center">
-        <td>2</td>
-        <td>Move and Climb</td>
+.serial{
+    font-size:40px;
+    font-weight:bold;
+}
 
-        <td>
-            <img src="images/wheel.png" width="120"><br>
-            Wheeled Mechanism
-        </td>
+.sub{
+    font-weight:bold;
+    width:200px;
+}
 
-        <td>
-            <img src="images/tracked.png" width="120"><br>
-            Tracked Mechanism
-        </td>
+.card{
+    background:white;
+    border-radius:15px;
+    padding:15px;
+    width:120px;
+    margin:auto;
+    box-shadow:0px 2px 5px rgba(0,0,0,0.2);
+}
 
-        <td>
-            <img src="images/linkage.png" width="120"><br>
-            Linkage Mechanism
-        </td>
+.card img{
+    width:80px;
+    height:80px;
+}
 
-        <td>
-            <img src="images/tristar.png" width="120"><br>
-            Tri-Star Wheel Mechanism
-        </td>
-    </tr>
+.name{
+    margin-top:10px;
+    font-size:18px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Activity - 3 : Morphological Chart</h1>
+
+<table>
+
+<tr>
+    <th>Serial No.</th>
+    <th>Subfunctions</th>
+    <th>Means 1</th>
+    <th>Means 2</th>
+    <th>Means 3</th>
+    <th>Means 4</th>
+    <th>Means 5</th>
+</tr>
+
+<tr>
+
+<td class="serial">1</td>
+
+<td class="sub">
+    CAPTURE OBJECT
+</td>
+
+<td>
+    <div class="card">
+        <img src="images/light.png">
+    </div>
+    <div class="name">Structured Light</div>
+</td>
+
+<td>
+    <div class="card">
+        <img src="images/laser.png">
+    </div>
+    <div class="name">Laser Triangulation</div>
+</td>
+
+<td>
+    <div class="card">
+        <img src="images/camera.png">
+    </div>
+    <div class="name">Photogrammetry</div>
+</td>
+
+<td>
+    <div class="card">
+        <img src="images/probe.png">
+    </div>
+    <div class="name">Contact Probe</div>
+</td>
+
+<td>
+    <div class="card">
+        <img src="images/lidar.png">
+    </div>
+    <div class="name">LiDAR Distance Sensor</div>
+</td>
+
+</tr>
+
+<tr>
+
+<td class="serial">2</td>
+
+<td class="sub">
+    PROCESS DATA
+</td>
+
+<td>
+    <div class="card">
+        <img src="images/pc.png">
+    </div>
+    <div class="name">PC Software</div>
+</td>
+
+<td>
+    <div class="card">
+        <img src="images/cloud.png">
+    </div>
+    <div class="name">Cloud Processing</div>
+</td>
+
+<td>
+    <div class="card">
+        <img src="images/dsp.png">
+    </div>
+    <div class="name">Onboard DSP</div>
+</td>
+
+<td>
+    <div class="card">
+        <img src="images/mobile.png">
+    </div>
+    <div class="name">Handheld Processor</div>
+</td>
+
+<td>
+    <div class="card">
+        <img src="images/gear.png">
+    </div>
+    <div class="name">Gantry Mechanism</div>
+</td>
+
+</tr>
 
 </table>
+
+</body>
+</html>
