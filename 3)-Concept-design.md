@@ -1,7 +1,6 @@
 <table border="1" cellspacing="0" cellpadding="5">
     <tr>
         <th colspan="3">Activity 1</th>
-
     </tr>
     <tr>
         <th>TEAM5</th>
@@ -90,7 +89,7 @@
     </tr>
 </table>
 
-#Activity 2 - Function Tree
+##Activity 2 - Function Tree
 
 ```mermaid
 flowchart TD
