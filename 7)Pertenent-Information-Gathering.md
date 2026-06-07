@@ -1,310 +1,91 @@
----
-layout: default
-title: Step Climbing Robot
----
+# Pertinent Information Gathering
 
-# Step Climbing Robot Using Rocker-Bogie Mechanism
+## Overview
 
-## Introduction
+Before designing the Step Climbing Robot, information was gathered regarding the mechanical and electrical components required for implementing the Rocker-Bogie mechanism. The study focused on understanding the working principles of various subsystems, their functions, and their contribution to the overall performance of the robot.
 
-The Step Climbing Robot is designed to traverse uneven terrain and climb obstacles that conventional wheeled robots cannot easily overcome. The robot uses a Rocker-Bogie suspension mechanism, originally developed for planetary rovers, which provides excellent stability and obstacle-climbing capability.
-
-The system is powered by six DC geared motors and controlled using an ESP32 microcontroller. The Rocker-Bogie mechanism distributes the load evenly across all wheels, allowing the robot to climb steps and rough surfaces while maintaining balance.
+The collected information helped in selecting appropriate components for mobility, structural support, control, power management, and wireless communication.
 
 ---
 
-# Need Statement
+## Components and Working Principles
 
-Design and develop a step-climbing robot capable of navigating uneven terrain and climbing obstacles using a Rocker-Bogie suspension mechanism while maintaining stability, mobility, and efficient power consumption.
-
----
-
-# Objectives
-
-- Design a Rocker-Bogie suspension system.
-- Enable step-climbing capability.
-- Maintain robot stability on rough terrain.
-- Minimize overall robot weight.
-- Select suitable motors based on torque calculations.
-- Ensure reliable operation through proper safety factors.
-
----
-
-# Components Used
-
-| Sl.No | Component | Purpose |
-|---------|-----------|----------|
-| 1 | Wheels | Structural support and movement |
-| 2 | Chassis / Frame | Robot body structure |
-| 3 | Motor Mounts | Motor support and alignment |
-| 4 | Links / Arms | Rocker-Bogie mechanism |
-| 5 | DC Geared Motors | Motion generation |
-| 6 | Motor Driver Module | Motor control |
-| 7 | ESP32 Microcontroller | Control and processing |
-| 8 | Battery Pack | Power supply |
-| 9 | Bluetooth Module | Wireless communication |
-| 10 | Jumper Wires | Electrical connections |
-| 11 | Switch | ON/OFF control |
+| Sl. No | Component / Part | Working Principle | Category | Reference Link |
+|---------|-----------------|-------------------|----------|---------------|
+| 1 | Wheels | Provide structural support and enable rolling motion for robot movement. | Mechanical | https://www.youtube.com/@MechanicalDesignB/shorts |
+| 2 | Chassis / Frame | Acts as the primary structure supporting all robot components. | Mechanical | https://www.youtube.com/@NevonProjectsOfficialv |
+| 3 | Motor Mounts | Ensure proper motor alignment and secure motor placement. | Mechanical | https://www.youtube.com/@NevonProjectsOfficialv |
+| 4 | Links / Arms | Form the Rocker-Bogie suspension mechanism and distribute load. | Mechanical | https://www.youtube.com/@NevonProjectsOfficialv |
+| 5 | DC Geared Motors | Convert electrical energy into mechanical rotational motion. | Electrical | https://www.youtube.com/@NevonProjectsOfficialv |
+| 6 | Motor Driver Module (L298N) | Controls motor speed and direction using PWM signals. | Electrical | https://www.youtube.com/@NevonProjectsOfficialv |
+| 7 | ESP32 Microcontroller | Processes control signals and executes robot commands. | Electrical | https://www.youtube.com/@NevonProjectsOfficialv |
+| 8 | Battery Pack (Li-ion / Li-Po) | Supplies electrical power to the complete system. | Electrical | https://www.youtube.com/@NevonProjectsOfficialv |
+| 9 | Bluetooth Module | Enables wireless communication between user and robot. | Electrical | https://www.youtube.com/@NevonProjectsOfficialv |
+| 10 | Jumper Wires | Establish electrical connections between components. | Electrical | https://www.youtube.com/@NevonProjectsOfficialv |
+| 11 | Switch | Provides manual ON/OFF control of the system. | Electrical | https://www.youtube.com/@NevonProjectsOfficialv |
 
 ---
 
-# Working Principle
+## Mechanical Components Study
 
-The Rocker-Bogie mechanism consists of two rocker arms connected to bogie links. Each side of the robot has three wheels driven by DC geared motors.
+### Wheels
+The wheels provide traction and support the weight of the robot. They are responsible for transmitting motor torque to the ground, enabling movement and obstacle climbing.
 
-When the front wheel encounters an obstacle, the rocker arm rotates upward, lifting the wheel over the obstacle. The bogie mechanism then distributes the load among the remaining wheels, ensuring continuous ground contact and maintaining stability.
+### Chassis / Frame
+The chassis serves as the main structural framework of the robot. It supports all mechanical and electrical components while maintaining rigidity and stability.
 
-The ESP32 controller sends commands to the motor drivers, which regulate the speed and direction of the DC motors. The robot can be controlled wirelessly using Bluetooth communication.
+### Motor Mounts
+Motor mounts securely hold the DC geared motors in position and ensure proper alignment with the wheels.
 
----
-
-# Design Calculations
-
-## 1. Acrylic Volume Calculation
-
-### Base Plate
-
-Dimensions:
-
-- Length = 150 mm
-- Width = 150 mm
-- Thickness = 3 mm
-
-```text
-V = 150 × 150 × 3
-  = 67,500 mm³
-```
+### Rocker-Bogie Links
+The rocker and bogie links form the suspension mechanism. They distribute the load across multiple wheels and allow the robot to climb obstacles without losing stability.
 
 ---
 
-### One Rocker Side
+## Electrical Components Study
 
-```text
-Total Length
+### DC Geared Motors
+DC geared motors provide the driving force required for robot locomotion. The gearbox increases torque while reducing speed, making them suitable for climbing applications.
 
-150 + 140 + 86 + 65
-= 441 mm
+### Motor Driver Module (L298N)
+The motor driver acts as an interface between the microcontroller and motors. It supplies the required current and controls motor direction and speed.
 
-Volume
+### ESP32 Microcontroller
+The ESP32 serves as the brain of the robot. It processes control inputs, communicates with peripherals, and executes movement commands.
 
-441 × 20 × 3
-= 26,460 mm³
-```
+### Battery Pack
+A rechargeable Li-ion or Li-Po battery supplies power to the motors, controller, and communication modules.
 
-Two Rockers:
+### Bluetooth Module
+The Bluetooth module allows wireless control of the robot through a smartphone or other Bluetooth-enabled device.
 
-```text
-2 × 26,460
-= 52,920 mm³
-```
+### Jumper Wires
+Jumper wires provide reliable electrical connections among electronic components.
 
----
-
-### One Bogie Side
-
-```text
-75 + 75
-= 150 mm
-
-Volume
-
-150 × 20 × 3
-= 9,000 mm³
-```
-
-Two Bogies:
-
-```text
-2 × 9,000
-= 18,000 mm³
-```
+### Switch
+The switch enables safe power management by allowing the user to turn the robot ON or OFF.
 
 ---
 
-### Total Acrylic Volume
+## Information Sources
 
-```text
-67,500 + 52,920 + 18,000
-= 138,420 mm³
-```
+### Mechanical Design Reference
+- https://www.youtube.com/@MechanicalDesignB/shorts
 
-Convert to cubic meters:
-
-```text
-138,420 × 10⁻⁹
-= 0.00013842 m³
-```
+### Rocker-Bogie and Robot Development Reference
+- https://www.youtube.com/@NevonProjectsOfficialv
 
 ---
 
-## 2. Acrylic Mass
+## Outcome of Information Gathering
 
-Density of Acrylic:
+Based on the information collected:
 
-```text
-ρ = 1190 kg/m³
-```
+- A Rocker-Bogie mechanism was selected for obstacle climbing.
+- Six DC geared motors were chosen for independent wheel drive.
+- ESP32 was selected as the controller due to its processing capability and wireless communication support.
+- L298N motor driver was selected for motor control.
+- Acrylic material was chosen for the chassis because of its lightweight and ease of fabrication.
+- A battery-powered system was selected to ensure portability and autonomous operation.
 
-Mass:
-
-```text
-m = ρV
-
-m = 1190 × 0.00013842
-
-m = 0.165 kg
-```
-
-### Result
-
-**Acrylic Frame Mass = 0.165 kg**
-
----
-
-## 3. Estimated Total Robot Mass
-
-| Component | Mass (kg) |
-|------------|------------|
-| Acrylic Frame | 0.165 |
-| 6 DC Motors | 0.600 |
-| 6 Wheels | 0.180 |
-| ESP32 + Drivers + Wiring | 0.150 |
-| Total | 1.095 |
-
-```text
-Total Mass = 1.095 kg
-```
-
----
-
-## 4. Weight Calculation
-
-```text
-W = mg
-
-W = 1.095 × 9.81
-
-W = 10.74 N
-```
-
----
-
-## 5. Wheel Torque Required
-
-Wheel Diameter:
-
-```text
-D = 100 mm = 0.1 m
-```
-
-Formula:
-
-```text
-T = (mgD)/2
-```
-
-Calculation:
-
-```text
-T = (1.095 × 9.81 × 0.1)/2
-
-T = 0.537 Nm
-```
-
----
-
-## 6. Torque Required Per Motor
-
-```text
-Tmotor = 0.537 / 6
-
-Tmotor = 0.0895 Nm
-```
-
----
-
-## 7. Motor Selection
-
-Conversion:
-
-```text
-1 kg-cm = 0.0981 Nm
-```
-
-Available Motor Torque:
-
-```text
-4.2 × 0.0981
-
-= 0.412 Nm
-```
-
-Selected Motor:
-
-- 30 RPM DC Gear Motor
-- 45 RPM DC Gear Motor
-
----
-
-## 8. Factor of Safety
-
-```text
-FoS = Available Torque / Required Torque
-
-FoS = 0.412 / 0.0895
-
-FoS = 4.60
-```
-
-Since FoS > 1, the selected motor can safely drive the robot.
-
----
-
-# Results
-
-| Parameter | Value |
-|------------|--------|
-| Acrylic Volume | 138,420 mm³ |
-| Acrylic Mass | 0.165 kg |
-| Total Robot Mass | 1.095 kg |
-| Weight | 10.74 N |
-| Total Torque Required | 0.537 Nm |
-| Torque Per Motor | 0.0895 Nm |
-| Available Motor Torque | 0.412 Nm |
-| Factor of Safety | 4.60 |
-
----
-
-# Advantages
-
-- Excellent obstacle climbing capability
-- High stability
-- Better terrain adaptability
-- Simple mechanical design
-- Low maintenance
-
----
-
-# Applications
-
-- Search and Rescue Robots
-- Planetary Exploration Rovers
-- Military Surveillance
-- Industrial Inspection
-- Agricultural Robots
-
----
-
-# Future Scope
-
-- Autonomous navigation using sensors
-- Obstacle detection using LiDAR
-- GPS-based navigation
-- Camera-based remote monitoring
-- AI-powered terrain adaptation
-
----
-
-# Conclusion
-
-The Rocker-Bogie Step Climbing Robot was successfully designed and analyzed. The calculated torque requirement is well within the capacity of the selected DC geared motors. The obtained Factor of Safety of 4.60 confirms the reliability of the design. The robot is capable of climbing obstacles while maintaining stability and efficient load distribution, making it suitable for rough terrain applications.
+The gathered information provided the foundation for the design, component selection, and performance calculations of the Step Climbing Robot.
