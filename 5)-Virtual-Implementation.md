@@ -29,6 +29,7 @@ Assembly
 
 ## Flow chart
 
+<img width="645" height="828" alt="image" src="https://github.com/user-attachments/assets/5e2cc204-5af9-43c5-8d6a-8bf72087d4ba" />
 
 
 ## circuit diagram
