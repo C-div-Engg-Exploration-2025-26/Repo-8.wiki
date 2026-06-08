@@ -28,7 +28,22 @@ Assembly
 <img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/5db18083-6bcb-485b-ad93-ab784eee8e70" />
 
 ## Flow chart
+## Stair-Climbing Robot Algorithm
 
+The robot follows these steps:
+
+1. Initialize the system.
+2. Move forward.
+3. Detect obstacles and avoid them.
+4. Detect a step.
+5. Align with the step.
+6. Activate the climbing mechanism.
+7. Lift front wheels.
+8. Pull the body upward.
+9. Push using rear wheels.
+10. Check balance and adjust if necessary.
+11. Resume normal movement after climbing.
+12. Monitor battery level and alert the user if low.
 
 ## circuit diagram
 
