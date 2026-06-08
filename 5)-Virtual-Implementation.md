@@ -28,23 +28,39 @@ Assembly
 <img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/5db18083-6bcb-485b-ad93-ab784eee8e70" />
 
 ## Flow chart
-## Stair-Climbing Robot Algorithm
+```mermaid
+flowchart TD
+    A([Start])
+    B[Initialize System]
+    C[Move Forward]
+    D{Obstacle Detected?}
+    E[Stop Motors and Change Direction]
+    F{Step Detected?}
+    G[Align Robot with Step]
+    H[Activate Climbing Mechanism]
+    I[Lift Front Wheels]
+    J[Pull Body Upward]
+    K[Rear Wheels Push Robot Upward]
+    L{Robot Balanced?}
+    M[Adjust Position]
+    N{Step Fully Climbed?}
+    O[Resume Normal Movement]
+    P{Battery Low?}
+    Q[Alert User]
+    R([End])
 
-The robot follows these steps:
-
-1. Initialize the system.
-2. Move forward.
-3. Detect obstacles and avoid them.
-4. Detect a step.
-5. Align with the step.
-6. Activate the climbing mechanism.
-7. Lift front wheels.
-8. Pull the body upward.
-9. Push using rear wheels.
-10. Check balance and adjust if necessary.
-11. Resume normal movement after climbing.
-12. Monitor battery level and alert the user if low.
-
+    A --> B --> C --> D
+    D -- Yes --> E --> C
+    D -- No --> F
+    F -- No --> C
+    F -- Yes --> G --> H --> I --> J --> K --> L
+    L -- No --> M --> L
+    L -- Yes --> N
+    N -- No --> I
+    N -- Yes --> O --> P
+    P -- Yes --> Q --> R
+    P -- No --> R
+```
 ## circuit diagram
 
 <img width="1173" height="407" alt="image" src="https://github.com/user-attachments/assets/78bb7243-f693-41f0-bbe5-c87022fe793e" />
