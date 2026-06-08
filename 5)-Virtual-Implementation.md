@@ -29,54 +29,7 @@ Assembly
 
 ## Flow chart
 
-# Robot Stair-Climbing Flowchart
 
-* **START**
-  └── Initialize system
-        └── Move Forward <────────────────────────────────────────┐
-              │                                                   │
-              ├──> [Decision] **Obstacle Detected?** │
-              │       ├── **yes** ──> Stop motors /               │
-              │       │               Wait/Change direction ──────┘
-              │       └── **no**
-              │            │
-              └──> [Decision] **Step detected?**
-                      ├── **no** ─────────────────────────────────┐
-                      │                                           │
-                      └── **yes** │
-                           │                                      │
-                           └── Stop and align robot with step <───┘
-                                 │
-                                 └── Activate climbing mechanism
-                                       │
-                                       └── Lift front wheels using linkage mechanism <────┐
-                                             │                                            │
-                                             └──> [Decision] **Front wheel on step?** │
-                                                     ├── **no** ──> Continue lifting ─────┘
-                                                     │              front wheels
-                                                     └── **yes**
-                                                          │
-                                                          └── Pull body upward
-                                                                │
-                                                                └── Rear wheels push robot upward
-                                                                      │
-                                                                      └──> [Decision] **Is Robot balanced?**
-                                                                              ├── **no** ──> Adjust position using
-                                                                              │              motor control ──┐
-                                                                              └── **yes** <──────────────────┘
-                                                                                   │
-                                                                                   └──> [Decision] **Step fully climbed?**
-                                                                                           ├── **no** ──> Continue climbing process ──┐
-                                                                                           │                                          │
-                                                                                           └── **yes** <──────────────────────────────┘
-                                                                                                │
-                                                                                                └── Resume Normal Movement
-                                                                                                      │
-                                                                                                      └──> [Decision] **Battery Low?**
-                                                                                                              ├── **no** ──> (Loops back to Move Forward)
-                                                                                                              └── **yes** ──> Stop system alert user
-                                                                                                                                    │
-                                                                                                                                    └── **END**
 ## circuit diagram
 
 <img width="1173" height="407" alt="image" src="https://github.com/user-attachments/assets/78bb7243-f693-41f0-bbe5-c87022fe793e" />
